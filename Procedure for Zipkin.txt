@@ -1,0 +1,28 @@
+               Steps To create Zipkin Server: (TWO WAYS)
+       ************************************************************
+First Ways : Direct Download using command Prompt
+=================================================
+1. Open Docker App on desktop and wait for its signal of running
+                          (bottom left down)
+
+2. Copy & paste this command to cmd prompt
+                                     docker run -d -p 9411:9411 openzipkin/zipkin
+        For the first time Docker will automatically download (pull) Zipkin from the internet. This takes about a minute.
+        Once done, it will output a long string of letters and numbers (the Container ID).
+
+3. You can then open your web browser and go to http://localhost:9411 to see Zipkin running.
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+Second Ways :  Download Zipkin jar file and run it using Command prompt
+=======================================================================
+1. Download Zipkin jar file
+          https://zipkin.io/pages/quickstart
+
+2. Choose second command  for local download and run through cmd.it will download the file and then we need to run it on there in cmd
+
+3. Go to location and run the file inside command prompt
+                     Java -jar zipkin-server-3.5.1-exec.jar
+       You will see Zipkin logo.The Server is running now
+
+4. You can then open your web browser and go to http://localhost:9411 to see Zipkin running.
